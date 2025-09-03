@@ -1,0 +1,26 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace practika
+{
+    internal class Program
+    {
+        static void Main(string[] args)
+        {
+            int[][] myArroy = new int [2][];
+
+             
+
+
+            Console.ReadLine();
+
+
+
+
+                
+        }
+    }
+}
